@@ -8,10 +8,10 @@ X-WR-CALDESC:Auto-synced class schedule for CorePower Yoga South Boulder.
 X-WR-CALNAME:CorePower Yoga — South Boulder
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-SUMMARY:📅 South Boulder feed last generated Dec 20\, 9:51 AM UTC
+SUMMARY:📅 South Boulder feed last generated Dec 20\, 4:38 PM UTC
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:sync-banner-south-boulder-2026-12-20@cp-calendar
 DESCRIPTION:This feed is regenerated on a schedule and Google Calendar may
   take hours to re-fetch it. Open a class's link to confirm it against the 
@@ -20,38 +20,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
-DTSTART:20261220T160000Z
-DTEND:20261220T170000Z
-DTSTAMP:20261220T095144Z
-UID:2fb155b8-c07e-5597-8100-3bd25b107d58@cp-calendar
-DESCRIPTION:Instructor: Alex M\nStudio: South Boulder\nSpots: 24 available
-  of 35\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
-  event link\, then pick this studio and date\, to check the live schedule 
- on corepoweryoga.com (CorePower has no direct per-class link).
-LOCATION:South Boulder
-URL:https://www.corepoweryoga.com/yoga-schedules/studio
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yoga Sculpt — South Boulder
-DTSTART:20261220T163000Z
-DTEND:20261220T173000Z
-DTSTAMP:20261220T095144Z
-UID:046dcfeb-5e09-58c0-9ec5-b1f9f206a29c@cp-calendar
-DESCRIPTION:Instructor: Greg M\nStudio: South Boulder\nSpots: 0 available 
- of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the 
- event link\, then pick this studio and date\, to check the live schedule o
- n corepoweryoga.com (CorePower has no direct per-class link).
-LOCATION:South Boulder
-URL:https://www.corepoweryoga.com/yoga-schedules/studio
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261220T180000Z
 DTEND:20261220T190000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:9797bf34-46c3-5a53-bb30-29f3cb8b513e@cp-calendar
-DESCRIPTION:Instructor: Alex M\nStudio: South Boulder\nSpots: 39 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+DESCRIPTION:Instructor: Alex M\nStudio: South Boulder\nSpots: 40 available
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -61,10 +35,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261220T190000Z
 DTEND:20261220T200000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:7b6d3b7e-53fb-5567-8b7c-9eb7b592cbfe@cp-calendar
-DESCRIPTION:Instructor: Eileen T\nStudio: South Boulder\nSpots: 31 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+DESCRIPTION:Instructor: Eileen T\nStudio: South Boulder\nSpots: 54 availab
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -74,10 +48,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261220T201500Z
 DTEND:20261220T211500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:b8bb63ae-293d-57fb-9fe2-134cb4ace709@cp-calendar
 DESCRIPTION:Instructor: Carly B\nStudio: South Boulder\nSpots: 39 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -87,10 +61,10 @@ BEGIN:VEVENT
 SUMMARY:Hot Yoga — South Boulder
 DTSTART:20261220T220000Z
 DTEND:20261220T230000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:1f35458a-4877-53bc-89ae-5e7d9a356a53@cp-calendar
 DESCRIPTION:Instructor: Soul L\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -100,10 +74,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261220T233000Z
 DTEND:20261221T003000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:52da3fb0-5bd1-541f-9356-de31fd57b4fb@cp-calendar
-DESCRIPTION:Instructor: Stella H\nStudio: South Boulder\nSpots: 46 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+DESCRIPTION:Instructor: Stella H\nStudio: South Boulder\nSpots: 41 availab
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -113,10 +87,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261221T001500Z
 DTEND:20261221T011500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:82419187-0e2f-5003-9846-81957584354c@cp-calendar
-DESCRIPTION:Instructor: Soul L\nStudio: South Boulder\nSpots: 38 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+DESCRIPTION:Instructor: Soul L\nStudio: South Boulder\nSpots: 36 available
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -126,10 +100,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261221T131500Z
 DTEND:20261221T141500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:3240ff85-ab36-5d03-a5d4-1cdaf5c8fdeb@cp-calendar
-DESCRIPTION:Instructor: Ally C\nStudio: South Boulder\nSpots: 54 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+DESCRIPTION:Instructor: Ally C\nStudio: South Boulder\nSpots: 53 available
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -139,10 +113,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261221T143000Z
 DTEND:20261221T153000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:1a3d0894-f967-5da2-9a3a-08df01594c7e@cp-calendar
 DESCRIPTION:Instructor: Emma M\nStudio: South Boulder\nSpots: 54 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -152,10 +126,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261221T160000Z
 DTEND:20261221T170000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:955413da-b3cb-5b6c-8df5-d9f958c9c1d0@cp-calendar
-DESCRIPTION:Instructor: Stella H\nStudio: South Boulder\nSpots: 46 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+DESCRIPTION:Instructor: Stella H\nStudio: South Boulder\nSpots: 44 availab
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -165,10 +139,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261221T163000Z
 DTEND:20261221T173000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:ef6a477c-95e3-5f1d-ae92-ddf243ef59a8@cp-calendar
 DESCRIPTION:Instructor: Devan A\nStudio: South Boulder\nSpots: 36 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -178,10 +152,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261221T180000Z
 DTEND:20261221T190000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:d0193a92-92ae-5b93-ae8a-ecc3ce52a00b@cp-calendar
 DESCRIPTION:Instructor: Devan A\nStudio: South Boulder\nSpots: 51 availabl
- e of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -191,10 +165,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261221T183000Z
 DTEND:20261221T193000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:b488ac3d-d6b4-5c3e-95f4-9cd00b420dc0@cp-calendar
 DESCRIPTION:Instructor: Ashley O\nStudio: South Boulder\nSpots: 40 availab
- le of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -204,23 +178,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga Strength X — South Boulder
 DTSTART:20261221T191500Z
 DTEND:20261221T200000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:f8769b42-e6f9-5727-be81-abe529af8b71@cp-calendar
 DESCRIPTION:Instructor: Raj S\nStudio: South Boulder\nSpots: 48 available 
- of 50\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the 
- event link\, then pick this studio and date\, to check the live schedule o
- n corepoweryoga.com (CorePower has no direct per-class link).
-LOCATION:South Boulder
-URL:https://www.corepoweryoga.com/yoga-schedules/studio
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CorePower Yoga 2 — South Boulder
-DTSTART:20261221T203000Z
-DTEND:20261221T213000Z
-DTSTAMP:20261220T095144Z
-UID:705b6425-8dd0-50f0-98db-a725e3044c2c@cp-calendar
-DESCRIPTION:Instructor: Raj S\nStudio: South Boulder\nSpots: 39 available 
- of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the 
+ of 50\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the 
  event link\, then pick this studio and date\, to check the live schedule o
  n corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -230,12 +191,25 @@ BEGIN:VEVENT
 SUMMARY:CoreRestore — South Boulder
 DTSTART:20261221T203000Z
 DTEND:20261221T213000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:2a57b75b-060b-5a71-849f-841eeb333f80@cp-calendar
 DESCRIPTION:Instructor: Ashley O\nStudio: South Boulder\nSpots: 54 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
+LOCATION:South Boulder
+URL:https://www.corepoweryoga.com/yoga-schedules/studio
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CorePower Yoga 2 — South Boulder
+DTSTART:20261221T203000Z
+DTEND:20261221T213000Z
+DTSTAMP:20261220T163851Z
+UID:705b6425-8dd0-50f0-98db-a725e3044c2c@cp-calendar
+DESCRIPTION:Instructor: Raj S\nStudio: South Boulder\nSpots: 39 available 
+ of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the 
+ event link\, then pick this studio and date\, to check the live schedule o
+ n corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -243,10 +217,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261221T221500Z
 DTEND:20261221T231500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:6c509fd0-cc5e-5920-ae00-eb4774e8a9d3@cp-calendar
-DESCRIPTION:Instructor: Camille B\nStudio: South Boulder\nSpots: 53 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+DESCRIPTION:Instructor: Camille B\nStudio: South Boulder\nSpots: 51 availa
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -256,10 +230,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261221T224500Z
 DTEND:20261221T234500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:46db6d70-538a-569a-88dc-8d52efbf66e0@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 39 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -269,10 +243,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261222T001500Z
 DTEND:20261222T011500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:576af28c-f925-5aa5-80d5-3bcb5f705d5a@cp-calendar
 DESCRIPTION:Instructor: Jennifer B\nStudio: South Boulder\nSpots: 38 avail
- able of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+ able of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -282,10 +256,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261222T004500Z
 DTEND:20261222T014500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:914d4d20-e2ea-5562-bb63-fad3ba086ea1@cp-calendar
 DESCRIPTION:Instructor: Sam L\nStudio: South Boulder\nSpots: 54 available 
- of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the 
+ of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the 
  event link\, then pick this studio and date\, to check the live schedule o
  n corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -295,10 +269,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261222T013000Z
 DTEND:20261222T023000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:e735e780-f0a3-5a7c-8d58-a19bda568e55@cp-calendar
-DESCRIPTION:Instructor: Margaret O\nStudio: South Boulder\nSpots: 39 avail
- able of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+DESCRIPTION:Instructor: Margaret O\nStudio: South Boulder\nSpots: 38 avail
+ able of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -308,10 +282,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261222T021500Z
 DTEND:20261222T031500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:72c2d2c8-7b70-5341-a296-ac9d04a041d1@cp-calendar
 DESCRIPTION:Instructor: Stella H\nStudio: South Boulder\nSpots: 51 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -321,10 +295,10 @@ BEGIN:VEVENT
 SUMMARY:CoreRestore — South Boulder
 DTSTART:20261222T024500Z
 DTEND:20261222T034500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:2c9d2637-fb48-5409-a973-7d70223549e2@cp-calendar
 DESCRIPTION:Instructor: Adrianna H\nStudio: South Boulder\nSpots: 39 avail
- able of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+ able of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -334,10 +308,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261222T130000Z
 DTEND:20261222T140000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:14acfda8-4fa3-5519-9688-5c14968f3883@cp-calendar
 DESCRIPTION:Instructor: Ally C\nStudio: South Boulder\nSpots: 54 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -347,10 +321,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261222T141500Z
 DTEND:20261222T151500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:ea905d0d-9d5d-5fc1-8b05-4c7c707d4b45@cp-calendar
 DESCRIPTION:Instructor: Emma M\nStudio: South Boulder\nSpots: 39 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -360,10 +334,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261222T143000Z
 DTEND:20261222T153000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:6ba75880-f4fb-5704-95d8-512b23cd3e0b@cp-calendar
 DESCRIPTION:Instructor: Ally C\nStudio: South Boulder\nSpots: 53 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -373,10 +347,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261222T160000Z
 DTEND:20261222T170000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:9fcbd53c-bce8-582f-9062-a8445d90e264@cp-calendar
-DESCRIPTION:Instructor: Ally C\nStudio: South Boulder\nSpots: 47 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+DESCRIPTION:Instructor: Ally C\nStudio: South Boulder\nSpots: 45 available
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -386,10 +360,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261222T163000Z
 DTEND:20261222T173000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:a099727b-122a-5323-ac60-dd3fdbe17a6f@cp-calendar
 DESCRIPTION:Instructor: Friday R\nStudio: South Boulder\nSpots: 38 availab
- le of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -399,10 +373,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261222T180000Z
 DTEND:20261222T190000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:4a570164-cbcc-548a-a9b0-c8b7559b24b6@cp-calendar
 DESCRIPTION:Instructor: Emerson M\nStudio: South Boulder\nSpots: 52 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -412,10 +386,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 1 — South Boulder
 DTSTART:20261222T183000Z
 DTEND:20261222T193000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:e6935d81-2571-5034-9806-90ad0b499e7f@cp-calendar
 DESCRIPTION:Instructor: Riley C\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -425,10 +399,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga Strength X — South Boulder
 DTSTART:20261222T191500Z
 DTEND:20261222T200000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:8f1077ee-9cbc-500e-8cbe-0a3ec02d0b0a@cp-calendar
 DESCRIPTION:Instructor: Raj S\nStudio: South Boulder\nSpots: 49 available 
- of 50\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the 
+ of 50\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the 
  event link\, then pick this studio and date\, to check the live schedule o
  n corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -438,10 +412,10 @@ BEGIN:VEVENT
 SUMMARY:CoreRestore — South Boulder
 DTSTART:20261222T203000Z
 DTEND:20261222T213000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:477d634f-54d9-5407-9466-b516db160708@cp-calendar
 DESCRIPTION:Instructor: Adrianna H\nStudio: South Boulder\nSpots: 40 avail
- able of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+ able of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -451,10 +425,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261222T221500Z
 DTEND:20261222T231500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:0b1ad27e-8ff4-5781-a313-5c06b44db486@cp-calendar
 DESCRIPTION:Instructor: Rachel M\nStudio: South Boulder\nSpots: 54 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -464,10 +438,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261222T224500Z
 DTEND:20261222T234500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:d9d9cb7b-1c1b-5afd-b029-2606bf803e71@cp-calendar
 DESCRIPTION:Instructor: Alex M\nStudio: South Boulder\nSpots: 39 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -477,10 +451,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261223T001500Z
 DTEND:20261223T011500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:819dc7ad-519f-5d8e-8201-07fd5894d4da@cp-calendar
 DESCRIPTION:Instructor: Sam L\nStudio: South Boulder\nSpots: 40 available 
- of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the 
+ of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the 
  event link\, then pick this studio and date\, to check the live schedule o
  n corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -490,10 +464,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261223T004500Z
 DTEND:20261223T014500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:9f72a104-97db-57eb-9a52-e238df31b22c@cp-calendar
 DESCRIPTION:Instructor: Stella H\nStudio: South Boulder\nSpots: 54 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -503,10 +477,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261223T013000Z
 DTEND:20261223T023000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:758386ec-29d8-5c2c-8386-33d16f7d8e5b@cp-calendar
 DESCRIPTION:Instructor: Terrie M\nStudio: South Boulder\nSpots: 40 availab
- le of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -516,10 +490,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261223T021500Z
 DTEND:20261223T031500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:f519b4f4-bfd2-5e75-972e-4d4d83b68adb@cp-calendar
 DESCRIPTION:Instructor: Stella H\nStudio: South Boulder\nSpots: 54 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -529,10 +503,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261223T130000Z
 DTEND:20261223T140000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:6805f024-0e82-539a-9060-43080ce52a4d@cp-calendar
 DESCRIPTION:Instructor: Ally C\nStudio: South Boulder\nSpots: 54 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -542,10 +516,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261223T160000Z
 DTEND:20261223T170000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:eb614877-4255-57b1-a8d8-0582943b0532@cp-calendar
 DESCRIPTION:Instructor: Emerson M\nStudio: South Boulder\nSpots: 51 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -555,10 +529,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261223T163000Z
 DTEND:20261223T173000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:dc44266e-3882-5a37-afe1-f4ab4059ec5e@cp-calendar
 DESCRIPTION:Instructor: Friday R\nStudio: South Boulder\nSpots: 39 availab
- le of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -568,10 +542,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261223T180000Z
 DTEND:20261223T190000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:7dfcfe78-e56a-52fc-a4d7-29690c375eed@cp-calendar
 DESCRIPTION:Instructor: Stella H\nStudio: South Boulder\nSpots: 53 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -581,10 +555,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261223T183000Z
 DTEND:20261223T193000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:34a2871e-5085-50b4-b7a3-aed80ce669e8@cp-calendar
 DESCRIPTION:Instructor: Ashley O\nStudio: South Boulder\nSpots: 40 availab
- le of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -594,10 +568,23 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga Strength X — South Boulder
 DTSTART:20261223T191500Z
 DTEND:20261223T200000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:8b5ab378-a7ab-51c2-922b-bb3da7e15d97@cp-calendar
 DESCRIPTION:Instructor: Monica M\nStudio: South Boulder\nSpots: 49 availab
- le of 50\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 50\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
+ he event link\, then pick this studio and date\, to check the live schedul
+ e on corepoweryoga.com (CorePower has no direct per-class link).
+LOCATION:South Boulder
+URL:https://www.corepoweryoga.com/yoga-schedules/studio
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CoreRestore — South Boulder
+DTSTART:20261223T203000Z
+DTEND:20261223T213000Z
+DTSTAMP:20261220T163851Z
+UID:2b21a1c4-82db-58b2-bdfa-3530cedaf768@cp-calendar
+DESCRIPTION:Instructor: Ashley O\nStudio: South Boulder\nSpots: 54 availab
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -607,25 +594,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261223T203000Z
 DTEND:20261223T213000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:6e29649f-d146-52a6-9951-24acd54eda47@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
-LOCATION:South Boulder
-URL:https://www.corepoweryoga.com/yoga-schedules/studio
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CoreRestore — South Boulder
-DTSTART:20261223T203000Z
-DTEND:20261223T213000Z
-DTSTAMP:20261220T095144Z
-UID:2b21a1c4-82db-58b2-bdfa-3530cedaf768@cp-calendar
-DESCRIPTION:Instructor: Ashley O\nStudio: South Boulder\nSpots: 54 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
- he event link\, then pick this studio and date\, to check the live schedul
- e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -633,10 +607,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261223T221500Z
 DTEND:20261223T231500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:50ba6efe-8856-572c-bdc8-eadb1c060fe8@cp-calendar
 DESCRIPTION:Instructor: Camille B\nStudio: South Boulder\nSpots: 54 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -646,10 +620,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261223T224500Z
 DTEND:20261223T234500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:d589c90f-9989-5bd2-98ab-db67ee2fec8b@cp-calendar
 DESCRIPTION:Instructor: Ashly K\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -659,10 +633,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261223T233000Z
 DTEND:20261224T003000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:23efbe55-6830-5f14-ad43-3537848b4629@cp-calendar
 DESCRIPTION:Instructor: Ally C\nStudio: South Boulder\nSpots: 54 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -672,10 +646,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261224T001500Z
 DTEND:20261224T011500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:fcec203e-488c-54cd-b59f-143cd3b6fea1@cp-calendar
 DESCRIPTION:Instructor: Ashly K\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -685,10 +659,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261224T004500Z
 DTEND:20261224T014500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:2ba854e1-e5f2-5d38-adf6-742af5927cd8@cp-calendar
 DESCRIPTION:Instructor: Ally C\nStudio: South Boulder\nSpots: 53 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -698,10 +672,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261224T130000Z
 DTEND:20261224T140000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:42f8c370-e94a-5727-b1dd-fe23ea5b0771@cp-calendar
 DESCRIPTION:Instructor: Will F\nStudio: South Boulder\nSpots: 39 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -711,10 +685,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261224T160000Z
 DTEND:20261224T170000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:7c0ce916-b906-51b0-9ce1-13340796b0c5@cp-calendar
 DESCRIPTION:Instructor: Laura L\nStudio: South Boulder\nSpots: 50 availabl
- e of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -724,10 +698,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261224T163000Z
 DTEND:20261224T173000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:578e10e4-d2c2-57d6-a8dd-c0cbff96d3d8@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 38 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -737,10 +711,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261224T183000Z
 DTEND:20261224T193000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:02dc496e-2b71-5564-9674-b19b55c0ccea@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -750,10 +724,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261224T203000Z
 DTEND:20261224T213000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:a88f1cd9-e5b9-5562-9e31-24d681a61107@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -763,10 +737,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261225T001500Z
 DTEND:20261225T011500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:ad71b98f-e2ff-526e-b291-38cceccfd332@cp-calendar
 DESCRIPTION:Instructor: Sam L\nStudio: South Boulder\nSpots: 40 available 
- of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the 
+ of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the 
  event link\, then pick this studio and date\, to check the live schedule o
  n corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -776,10 +750,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261225T143000Z
 DTEND:20261225T153000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:928ba472-de76-5d1e-b9fb-6f4fd73e2ae3@cp-calendar
 DESCRIPTION:Instructor: Virginia S\nStudio: South Boulder\nSpots: 51 avail
- able of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+ able of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -789,10 +763,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261225T163000Z
 DTEND:20261225T173000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:6a2ee2bb-f000-5abf-b11e-3a8c7f218161@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 37 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -802,10 +776,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261225T180000Z
 DTEND:20261225T190000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:e795c7bc-625c-5b6e-b427-763d059a28e2@cp-calendar
 DESCRIPTION:Instructor: Kaley M\nStudio: South Boulder\nSpots: 54 availabl
- e of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -815,10 +789,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga Strength X — South Boulder
 DTSTART:20261225T210000Z
 DTEND:20261225T214500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:6181e304-7672-52ce-a7d8-730dbc159a17@cp-calendar
 DESCRIPTION:Instructor: Laura L\nStudio: South Boulder\nSpots: 49 availabl
- e of 50\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 50\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -828,10 +802,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261225T221500Z
 DTEND:20261225T231500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:7712ae94-5a6d-57b3-b46b-2dc87661d5e8@cp-calendar
 DESCRIPTION:Instructor: Laura L\nStudio: South Boulder\nSpots: 53 availabl
- e of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -841,10 +815,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261226T150000Z
 DTEND:20261226T160000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:7680c0ed-5b23-55b9-a6eb-9a0cc978dec6@cp-calendar
 DESCRIPTION:Instructor: Virginia S\nStudio: South Boulder\nSpots: 51 avail
- able of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+ able of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -854,10 +828,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261226T160000Z
 DTEND:20261226T170000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:86b15c0c-4987-5cd9-bc91-17a01d450abc@cp-calendar
 DESCRIPTION:Instructor: Will F\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -867,10 +841,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261226T163000Z
 DTEND:20261226T174500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:c5f36971-7747-599e-8552-586d368bd667@cp-calendar
 DESCRIPTION:Instructor: Virginia S\nStudio: South Boulder\nSpots: 48 avail
- able of 50\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+ able of 50\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -880,10 +854,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261226T180000Z
 DTEND:20261226T190000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:3fb5a553-2fec-56b2-a663-d5bc3990f8e7@cp-calendar
 DESCRIPTION:Instructor: Carly B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -893,10 +867,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261226T201500Z
 DTEND:20261226T211500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:0d447957-2138-5700-9181-1e62821c9253@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -906,10 +880,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261226T210000Z
 DTEND:20261226T220000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:a6fdca99-ef59-52f7-af33-6be0e7a9d56e@cp-calendar
 DESCRIPTION:Instructor: Laura L\nStudio: South Boulder\nSpots: 54 availabl
- e of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -919,10 +893,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261227T001500Z
 DTEND:20261227T011500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:744b77eb-1414-517b-8a3a-d2280a57c916@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -932,10 +906,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 1 — South Boulder
 DTSTART:20261227T020000Z
 DTEND:20261227T030000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:1af2b7c2-dedf-5141-b1f3-d6721417f625@cp-calendar
 DESCRIPTION:Instructor: John P\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -945,10 +919,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261227T160000Z
 DTEND:20261227T170000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:e652f323-da3b-5a61-84f6-c7b3d2256f3d@cp-calendar
 DESCRIPTION:Instructor: Alex M\nStudio: South Boulder\nSpots: 35 available
-  of 35\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 35\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -958,10 +932,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261227T163000Z
 DTEND:20261227T173000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:aed8438e-b9e4-5d0f-ab1a-213f989bf5ab@cp-calendar
-DESCRIPTION:Instructor: Greg M\nStudio: South Boulder\nSpots: 51 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+DESCRIPTION:Instructor: Greg M\nStudio: South Boulder\nSpots: 50 available
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -971,10 +945,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261227T180000Z
 DTEND:20261227T190000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:a9ab14d0-c24c-5271-a119-67eac8e00152@cp-calendar
 DESCRIPTION:Instructor: Alex M\nStudio: South Boulder\nSpots: 39 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -984,10 +958,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261227T193000Z
 DTEND:20261227T203000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:f28c626c-09ce-5c57-acad-a3513bf97b20@cp-calendar
 DESCRIPTION:Instructor: Gracynn B\nStudio: South Boulder\nSpots: 54 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -997,10 +971,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261227T201500Z
 DTEND:20261227T211500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:bc7de30d-c3be-5fbc-a09f-3da6b69cbb0e@cp-calendar
 DESCRIPTION:Instructor: Carly B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1010,10 +984,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261227T210000Z
 DTEND:20261227T220000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:58f32db0-c57b-5a3b-90e6-a79e9b15e5aa@cp-calendar
 DESCRIPTION:Instructor: Ava L\nStudio: South Boulder\nSpots: 54 available 
- of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the 
+ of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the 
  event link\, then pick this studio and date\, to check the live schedule o
  n corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1023,10 +997,10 @@ BEGIN:VEVENT
 SUMMARY:Hot Yoga — South Boulder
 DTSTART:20261227T220000Z
 DTEND:20261227T230000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:6fd5604b-a26e-5491-8d36-1029bb807b6c@cp-calendar
 DESCRIPTION:Instructor: Soul L\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1036,10 +1010,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261227T233000Z
 DTEND:20261228T003000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:92e91d80-f690-5d51-b4db-48db32c31753@cp-calendar
 DESCRIPTION:Instructor: Mekenzie K\nStudio: South Boulder\nSpots: 54 avail
- able of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+ able of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1049,10 +1023,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261228T001500Z
 DTEND:20261228T011500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:9ecc7393-5bc7-58dc-a56e-807539ef3b0c@cp-calendar
 DESCRIPTION:Instructor: Soul L\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1062,10 +1036,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261228T010000Z
 DTEND:20261228T020000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:c73d5fc2-b8ff-5a9c-83e0-4e9446e41f3a@cp-calendar
 DESCRIPTION:Instructor: Kaley M\nStudio: South Boulder\nSpots: 54 availabl
- e of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1075,10 +1049,10 @@ BEGIN:VEVENT
 SUMMARY:Hot Power Fusion — South Boulder
 DTSTART:20261228T023000Z
 DTEND:20261228T033000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:f0abc8f9-255e-5516-8b40-fd4538e62020@cp-calendar
 DESCRIPTION:Instructor: Al .\nStudio: South Boulder\nSpots: 40 available o
- f 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the e
+ f 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the e
  vent link\, then pick this studio and date\, to check the live schedule on
   corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1088,10 +1062,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261228T130000Z
 DTEND:20261228T140000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:7bfc877a-c771-5e18-b5fd-94e92f43d07c@cp-calendar
 DESCRIPTION:Instructor: Jessica S\nStudio: South Boulder\nSpots: 40 availa
- ble of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1101,10 +1075,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261228T131500Z
 DTEND:20261228T141500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:b768d042-2777-5454-9e5e-6c6e89403f21@cp-calendar
 DESCRIPTION:Instructor: Kaitlyn R\nStudio: South Boulder\nSpots: 54 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1114,10 +1088,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261228T143000Z
 DTEND:20261228T153000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:029afb14-c93e-519c-8014-adc2cbf74679@cp-calendar
 DESCRIPTION:Instructor: Emma M\nStudio: South Boulder\nSpots: 54 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1127,10 +1101,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261228T143000Z
 DTEND:20261228T153000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:79f6e771-083f-5054-b680-8a668237e07e@cp-calendar
 DESCRIPTION:Instructor: Jessica S\nStudio: South Boulder\nSpots: 40 availa
- ble of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1140,10 +1114,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261228T160000Z
 DTEND:20261228T170000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:2a549654-5846-53be-9a7c-ab22b4d3e481@cp-calendar
 DESCRIPTION:Instructor: Lulu L\nStudio: South Boulder\nSpots: 53 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1153,10 +1127,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261228T163000Z
 DTEND:20261228T173000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:a02f3eb2-3082-5c8e-b5d2-61d963c583df@cp-calendar
 DESCRIPTION:Instructor: Devan A\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1166,10 +1140,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261228T180000Z
 DTEND:20261228T190000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:636a3283-8c67-5657-a1f6-a30b57be302f@cp-calendar
 DESCRIPTION:Instructor: Devan A\nStudio: South Boulder\nSpots: 54 availabl
- e of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1179,10 +1153,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261228T183000Z
 DTEND:20261228T193000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:d0fd399f-7c47-5745-989e-86728ac99bee@cp-calendar
 DESCRIPTION:Instructor: Ashley O\nStudio: South Boulder\nSpots: 40 availab
- le of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1192,25 +1166,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga Strength X — South Boulder
 DTSTART:20261228T191500Z
 DTEND:20261228T200000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:f48ec234-fbfd-5f0f-a4b9-2aaba38563af@cp-calendar
 DESCRIPTION:Instructor: Raj S\nStudio: South Boulder\nSpots: 50 available 
- of 50\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the 
+ of 50\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the 
  event link\, then pick this studio and date\, to check the live schedule o
  n corepoweryoga.com (CorePower has no direct per-class link).
-LOCATION:South Boulder
-URL:https://www.corepoweryoga.com/yoga-schedules/studio
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CorePower Yoga 2 — South Boulder
-DTSTART:20261228T203000Z
-DTEND:20261228T213000Z
-DTSTAMP:20261220T095144Z
-UID:22053385-ee45-577a-ab08-7a8afde31820@cp-calendar
-DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
- e event link\, then pick this studio and date\, to check the live schedule
-  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -1218,12 +1179,25 @@ BEGIN:VEVENT
 SUMMARY:CoreRestore — South Boulder
 DTSTART:20261228T203000Z
 DTEND:20261228T213000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:fd439f94-0b0d-521a-8d22-10af2e66d9a4@cp-calendar
 DESCRIPTION:Instructor: Ashley O\nStudio: South Boulder\nSpots: 54 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
+LOCATION:South Boulder
+URL:https://www.corepoweryoga.com/yoga-schedules/studio
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CorePower Yoga 2 — South Boulder
+DTSTART:20261228T203000Z
+DTEND:20261228T213000Z
+DTSTAMP:20261220T163851Z
+UID:22053385-ee45-577a-ab08-7a8afde31820@cp-calendar
+DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
+ e event link\, then pick this studio and date\, to check the live schedule
+  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -1231,10 +1205,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261228T221500Z
 DTEND:20261228T231500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:b63a6380-7940-50b4-878a-554eefc60db8@cp-calendar
 DESCRIPTION:Instructor: Camille B\nStudio: South Boulder\nSpots: 54 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1244,10 +1218,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261228T224500Z
 DTEND:20261228T234500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:5545f064-e2b0-5686-9a77-8ecfae291cc6@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1257,10 +1231,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261228T233000Z
 DTEND:20261229T003000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:7259f31f-4ad8-5fc9-82e2-65d88ee176cc@cp-calendar
 DESCRIPTION:Instructor: Kaitlin C\nStudio: South Boulder\nSpots: 54 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1270,10 +1244,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261229T001500Z
 DTEND:20261229T011500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:546fdc49-48dc-581b-bda1-ef50ed5ae93d@cp-calendar
 DESCRIPTION:Instructor: Will F\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1283,10 +1257,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261229T004500Z
 DTEND:20261229T014500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:65f3c207-d0bd-59dc-9993-0b94097ba62f@cp-calendar
 DESCRIPTION:Instructor: Sam L\nStudio: South Boulder\nSpots: 54 available 
- of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the 
+ of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the 
  event link\, then pick this studio and date\, to check the live schedule o
  n corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1296,10 +1270,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261229T013000Z
 DTEND:20261229T023000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:33f0c2c7-ea81-54a6-94de-28b35f60fed0@cp-calendar
 DESCRIPTION:Instructor: Margaret O\nStudio: South Boulder\nSpots: 39 avail
- able of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+ able of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1309,10 +1283,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261229T021500Z
 DTEND:20261229T031500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:279eb8b3-fd50-5ca8-bf41-2396e3c4689d@cp-calendar
 DESCRIPTION:Instructor: Matilde L\nStudio: South Boulder\nSpots: 54 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1322,10 +1296,10 @@ BEGIN:VEVENT
 SUMMARY:CoreRestore — South Boulder
 DTSTART:20261229T024500Z
 DTEND:20261229T034500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:9a5a5a21-f81c-57a5-a3b4-c6a679df3f23@cp-calendar
 DESCRIPTION:Instructor: Adrianna H\nStudio: South Boulder\nSpots: 39 avail
- able of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+ able of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1335,10 +1309,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261229T130000Z
 DTEND:20261229T140000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:23da6d3c-ddee-5a7c-818b-cfd3f2022134@cp-calendar
 DESCRIPTION:Instructor: Ally C\nStudio: South Boulder\nSpots: 53 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1348,10 +1322,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261229T141500Z
 DTEND:20261229T151500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:ec074ff0-917a-59b3-afe7-f520e64d2e8a@cp-calendar
 DESCRIPTION:Instructor: Laramie R\nStudio: South Boulder\nSpots: 40 availa
- ble of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1361,10 +1335,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261229T160000Z
 DTEND:20261229T170000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:4b06976a-ecd6-5bdf-b17b-e05aa10d3f5b@cp-calendar
 DESCRIPTION:Instructor: Kaitlin C\nStudio: South Boulder\nSpots: 53 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1374,10 +1348,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261229T163000Z
 DTEND:20261229T173000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:c41d4566-43ac-57f0-8031-7c88e4647aa1@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1387,10 +1361,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261229T180000Z
 DTEND:20261229T190000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:0115ee97-bf39-536d-af19-803833c00d6b@cp-calendar
 DESCRIPTION:Instructor: Emerson M\nStudio: South Boulder\nSpots: 52 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1400,10 +1374,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 1 — South Boulder
 DTSTART:20261229T183000Z
 DTEND:20261229T193000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:9fb62e1e-0788-5a7a-b073-cd25641255ee@cp-calendar
 DESCRIPTION:Instructor: Riley C\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1413,10 +1387,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga Strength X — South Boulder
 DTSTART:20261229T191500Z
 DTEND:20261229T200000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:081eb360-36a0-52d5-9874-a2bfd2fac7a9@cp-calendar
 DESCRIPTION:Instructor: Raj S\nStudio: South Boulder\nSpots: 50 available 
- of 50\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the 
+ of 50\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the 
  event link\, then pick this studio and date\, to check the live schedule o
  n corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1426,10 +1400,10 @@ BEGIN:VEVENT
 SUMMARY:CoreRestore — South Boulder
 DTSTART:20261229T203000Z
 DTEND:20261229T213000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:1d19b058-579d-5a5b-9bcc-7a4abf784581@cp-calendar
 DESCRIPTION:Instructor: Adrianna H\nStudio: South Boulder\nSpots: 40 avail
- able of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+ able of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1439,10 +1413,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261229T221500Z
 DTEND:20261229T231500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:a18fdaf8-5903-58a3-9cf7-da7924569415@cp-calendar
 DESCRIPTION:Instructor: Rachel M\nStudio: South Boulder\nSpots: 54 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1452,10 +1426,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261229T224500Z
 DTEND:20261229T234500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:7eedea02-2053-5a9b-85c9-69ca64f8e41d@cp-calendar
 DESCRIPTION:Instructor: Alex M\nStudio: South Boulder\nSpots: 39 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1465,10 +1439,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261230T001500Z
 DTEND:20261230T011500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:fe9a2e25-0d8a-589a-a002-910471ae8f18@cp-calendar
 DESCRIPTION:Instructor: Sam L\nStudio: South Boulder\nSpots: 40 available 
- of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the 
+ of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the 
  event link\, then pick this studio and date\, to check the live schedule o
  n corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1478,10 +1452,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261230T004500Z
 DTEND:20261230T014500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:eaa0b1d5-6fc4-5b84-8895-892e5112cb11@cp-calendar
 DESCRIPTION:Instructor: Emma M\nStudio: South Boulder\nSpots: 54 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1491,10 +1465,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261230T013000Z
 DTEND:20261230T023000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:6c566f03-f8b6-56b7-a699-56d4daa73dbb@cp-calendar
 DESCRIPTION:Instructor: Terrie M\nStudio: South Boulder\nSpots: 40 availab
- le of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1504,10 +1478,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261230T021500Z
 DTEND:20261230T031500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:48c334ef-de77-5f3c-a6bb-9b12517b7e17@cp-calendar
 DESCRIPTION:Instructor: Stella H\nStudio: South Boulder\nSpots: 54 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1517,25 +1491,12 @@ BEGIN:VEVENT
 SUMMARY:Hot Power Fusion — South Boulder
 DTSTART:20261230T024500Z
 DTEND:20261230T034500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:f991ef3f-9c0e-57c2-bb5c-aa1ccdb41948@cp-calendar
 DESCRIPTION:Instructor: Al .\nStudio: South Boulder\nSpots: 40 available o
- f 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the e
+ f 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the e
  vent link\, then pick this studio and date\, to check the live schedule on
   corepoweryoga.com (CorePower has no direct per-class link).
-LOCATION:South Boulder
-URL:https://www.corepoweryoga.com/yoga-schedules/studio
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yoga Sculpt — South Boulder
-DTSTART:20261230T130000Z
-DTEND:20261230T140000Z
-DTSTAMP:20261220T095144Z
-UID:b2abcca7-024f-5338-a92f-59f90ee13c35@cp-calendar
-DESCRIPTION:Instructor: Ally C\nStudio: South Boulder\nSpots: 54 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
-  event link\, then pick this studio and date\, to check the live schedule 
- on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -1543,10 +1504,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261230T130000Z
 DTEND:20261230T140000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:aa9c0a9c-89ae-5f68-b4e7-86f56319b3b6@cp-calendar
 DESCRIPTION:Instructor: Laramie R\nStudio: South Boulder\nSpots: 40 availa
- ble of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1554,12 +1515,25 @@ URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
+DTSTART:20261230T130000Z
+DTEND:20261230T140000Z
+DTSTAMP:20261220T163851Z
+UID:b2abcca7-024f-5338-a92f-59f90ee13c35@cp-calendar
+DESCRIPTION:Instructor: Ally C\nStudio: South Boulder\nSpots: 54 available
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
+  event link\, then pick this studio and date\, to check the live schedule 
+ on corepoweryoga.com (CorePower has no direct per-class link).
+LOCATION:South Boulder
+URL:https://www.corepoweryoga.com/yoga-schedules/studio
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261230T143000Z
 DTEND:20261230T153000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:38ba1f1a-d1f6-5408-bd90-46121b360d2e@cp-calendar
 DESCRIPTION:Instructor: Natalie M\nStudio: South Boulder\nSpots: 54 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1569,10 +1543,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261230T160000Z
 DTEND:20261230T170000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:3e8138cf-60ef-5c13-ab6d-36afaaafb94f@cp-calendar
 DESCRIPTION:Instructor: Natalie M\nStudio: South Boulder\nSpots: 54 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1582,10 +1556,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261230T163000Z
 DTEND:20261230T173000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:e7de92c3-2566-58b3-970b-1915e8e40d9e@cp-calendar
 DESCRIPTION:Instructor: Margaret O\nStudio: South Boulder\nSpots: 40 avail
- able of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+ able of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1595,10 +1569,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261230T180000Z
 DTEND:20261230T190000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:d763aaf2-776a-5ba2-bec1-f457a4af74da@cp-calendar
 DESCRIPTION:Instructor: Kaitlyn R\nStudio: South Boulder\nSpots: 53 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1608,10 +1582,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261230T183000Z
 DTEND:20261230T193000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:3df56046-3f03-5b4e-93ea-f09dfe96c140@cp-calendar
 DESCRIPTION:Instructor: Ashley O\nStudio: South Boulder\nSpots: 40 availab
- le of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1621,10 +1595,23 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga Strength X — South Boulder
 DTSTART:20261230T191500Z
 DTEND:20261230T200000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:495a24e4-f380-549c-9d52-d813488a773e@cp-calendar
 DESCRIPTION:Instructor: Monica M\nStudio: South Boulder\nSpots: 50 availab
- le of 50\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 50\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
+ he event link\, then pick this studio and date\, to check the live schedul
+ e on corepoweryoga.com (CorePower has no direct per-class link).
+LOCATION:South Boulder
+URL:https://www.corepoweryoga.com/yoga-schedules/studio
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CoreRestore — South Boulder
+DTSTART:20261230T203000Z
+DTEND:20261230T213000Z
+DTSTAMP:20261220T163851Z
+UID:5cedad31-56d6-55a1-8533-bd44d627b9ba@cp-calendar
+DESCRIPTION:Instructor: Ashley O\nStudio: South Boulder\nSpots: 54 availab
+ le of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1634,25 +1621,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261230T203000Z
 DTEND:20261230T213000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:0c0cc34f-1363-5619-b6aa-ae1d8204b3ff@cp-calendar
 DESCRIPTION:Instructor: Soul L\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
-LOCATION:South Boulder
-URL:https://www.corepoweryoga.com/yoga-schedules/studio
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CoreRestore — South Boulder
-DTSTART:20261230T203000Z
-DTEND:20261230T213000Z
-DTSTAMP:20261220T095144Z
-UID:5cedad31-56d6-55a1-8533-bd44d627b9ba@cp-calendar
-DESCRIPTION:Instructor: Ashley O\nStudio: South Boulder\nSpots: 54 availab
- le of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
- he event link\, then pick this studio and date\, to check the live schedul
- e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -1660,10 +1634,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261230T221500Z
 DTEND:20261230T231500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:3f6494a4-3012-5a48-9e14-b3b177dd5858@cp-calendar
 DESCRIPTION:Instructor: Camille B\nStudio: South Boulder\nSpots: 54 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1673,10 +1647,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261230T224500Z
 DTEND:20261230T234500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:502df778-fb99-5162-ba3c-2a12faedf055@cp-calendar
 DESCRIPTION:Instructor: Ashly K\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1686,10 +1660,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261230T233000Z
 DTEND:20261231T003000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:ee2221e2-f896-5641-bb61-981a57710231@cp-calendar
 DESCRIPTION:Instructor: Kaitlin C\nStudio: South Boulder\nSpots: 54 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1699,10 +1673,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261231T001500Z
 DTEND:20261231T011500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:063f6c74-9f73-529a-bf28-25b60a0398c7@cp-calendar
 DESCRIPTION:Instructor: Ashly K\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1712,10 +1686,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261231T004500Z
 DTEND:20261231T014500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:e49de02f-b721-5bd6-b93d-7ba0ae1b861c@cp-calendar
 DESCRIPTION:Instructor: Jenna S\nStudio: South Boulder\nSpots: 54 availabl
- e of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1725,10 +1699,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261231T013000Z
 DTEND:20261231T023000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:2fa22eff-35cb-5bde-9a09-abfb756674cb@cp-calendar
 DESCRIPTION:Instructor: Jessica S\nStudio: South Boulder\nSpots: 40 availa
- ble of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1738,10 +1712,10 @@ BEGIN:VEVENT
 SUMMARY:Hot Power Fusion — South Boulder
 DTSTART:20261231T024500Z
 DTEND:20261231T034500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:a1bf0372-43b2-509a-9ed4-085166c7567f@cp-calendar
 DESCRIPTION:Instructor: Jyll L\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1751,10 +1725,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261231T130000Z
 DTEND:20261231T140000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:7659fda0-f601-5abe-8296-22403bed39ae@cp-calendar
 DESCRIPTION:Instructor: Will F\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1764,10 +1738,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:573334f8-9293-5980-97e7-6784bc1345ec@cp-calendar
 DESCRIPTION:Instructor: Laura L\nStudio: South Boulder\nSpots: 54 availabl
- e of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1777,10 +1751,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261231T163000Z
 DTEND:20261231T173000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:bc27ab75-b23e-5f38-a179-d1219207bf17@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1790,10 +1764,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261231T183000Z
 DTEND:20261231T193000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:9cd341e4-1ebb-5e3d-bc6f-c78275460c5f@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 39 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1803,10 +1777,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261231T203000Z
 DTEND:20261231T213000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:7afb5c6e-80c8-50ce-80e2-6ee813fcbbb8@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1816,10 +1790,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261231T221500Z
 DTEND:20261231T231500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:2b9788c6-7f9b-5782-be71-0db53caf54f8@cp-calendar
 DESCRIPTION:Instructor: Natalie H\nStudio: South Boulder\nSpots: 54 availa
- ble of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap 
+ ble of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap 
  the event link\, then pick this studio and date\, to check the live schedu
  le on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1829,10 +1803,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20261231T224500Z
 DTEND:20261231T234500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:d1702672-4794-556b-9846-0de55da651fb@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1842,10 +1816,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20261231T233000Z
 DTEND:20270101T004500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:a71f5f0a-e8fc-53be-9db2-e145c3e87143@cp-calendar
 DESCRIPTION:Instructor: Sam L\nStudio: South Boulder\nSpots: 54 available 
- of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the 
+ of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the 
  event link\, then pick this studio and date\, to check the live schedule o
  n corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1855,10 +1829,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20270101T161500Z
 DTEND:20270101T171500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:7e6cd8e9-3487-50a1-9f29-791ec4ee12bf@cp-calendar
 DESCRIPTION:Instructor: Jill F\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1868,10 +1842,10 @@ BEGIN:VEVENT
 SUMMARY:Hot Power Fusion — South Boulder
 DTSTART:20270101T174500Z
 DTEND:20270101T184500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:068f3a8a-d36d-5bfd-8692-4eea8512e93c@cp-calendar
 DESCRIPTION:Instructor: Jyll L\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1881,10 +1855,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga Strength X — South Boulder
 DTSTART:20270101T191500Z
 DTEND:20270101T200000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:42050aa7-c79f-50b6-8818-b0a2178403ac@cp-calendar
 DESCRIPTION:Instructor: Monica M\nStudio: South Boulder\nSpots: 50 availab
- le of 50\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 50\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1894,10 +1868,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20270101T203000Z
 DTEND:20270101T213000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:22a8481c-2a49-526d-b261-f8a294a44b12@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1907,10 +1881,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20270101T221500Z
 DTEND:20270101T231500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:3ed60050-904e-5ed5-848e-98451944194d@cp-calendar
 DESCRIPTION:Instructor: Laura L\nStudio: South Boulder\nSpots: 54 availabl
- e of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1920,10 +1894,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20270101T223000Z
 DTEND:20270101T234500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:c3ec0d3d-826e-5da3-b156-012d4f82eac2@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1933,10 +1907,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20270102T001500Z
 DTEND:20270102T011500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:6711b9ff-736e-5bef-8089-bfc317d2798d@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1946,10 +1920,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20270102T150000Z
 DTEND:20270102T160000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:1be5375d-c6d4-50c1-95f6-8f50f7289e0a@cp-calendar
 DESCRIPTION:Instructor: Virginia S\nStudio: South Boulder\nSpots: 54 avail
- able of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+ able of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1959,10 +1933,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20270102T160000Z
 DTEND:20270102T170000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:40973f7f-6f70-55f8-abdc-22ad041dbeca@cp-calendar
 DESCRIPTION:Instructor: Will F\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1972,10 +1946,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20270102T163000Z
 DTEND:20270102T174500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:a055603a-73f3-5bca-bcf9-f016cea48194@cp-calendar
 DESCRIPTION:Instructor: Virginia S\nStudio: South Boulder\nSpots: 50 avail
- able of 50\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap
+ able of 50\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap
   the event link\, then pick this studio and date\, to check the live sched
  ule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1985,10 +1959,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20270102T180000Z
 DTEND:20270102T190000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:acde0680-8fc2-5d74-8032-cfe0e9d205db@cp-calendar
 DESCRIPTION:Instructor: Carly B\nStudio: South Boulder\nSpots: 40 availabl
- e of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -1998,10 +1972,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20270102T193000Z
 DTEND:20270102T203000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:e3b6cf8d-52be-5458-b0ea-b9b78cf0d3be@cp-calendar
 DESCRIPTION:Instructor: Lulu L\nStudio: South Boulder\nSpots: 54 available
-  of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -2011,10 +1985,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20270102T201500Z
 DTEND:20270102T211500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:fc8a933d-ea8c-5c16-91f3-3ec6f4306986@cp-calendar
 DESCRIPTION:Instructor: Terrie M\nStudio: South Boulder\nSpots: 40 availab
- le of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap t
+ le of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap t
  he event link\, then pick this studio and date\, to check the live schedul
  e on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -2024,10 +1998,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — South Boulder
 DTSTART:20270102T210000Z
 DTEND:20270102T220000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:804f2d58-7a2d-5523-9557-c389bb9bfcdc@cp-calendar
 DESCRIPTION:Instructor: Laura L\nStudio: South Boulder\nSpots: 54 availabl
- e of 54\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap th
+ e of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap th
  e event link\, then pick this studio and date\, to check the live schedule
   on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -2037,10 +2011,10 @@ BEGIN:VEVENT
 SUMMARY:Hot Yoga — South Boulder
 DTSTART:20270102T220000Z
 DTEND:20270102T230000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:3f515581-8999-5e2f-ba57-0115a3577ba0@cp-calendar
 DESCRIPTION:Instructor: Jess W\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -2050,10 +2024,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — South Boulder
 DTSTART:20270103T001500Z
 DTEND:20270103T011500Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:69be7fcb-e4be-553e-87fc-21482e55de5c@cp-calendar
 DESCRIPTION:Instructor: Jess W\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
@@ -2063,10 +2037,36 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 1 — South Boulder
 DTSTART:20270103T020000Z
 DTEND:20270103T030000Z
-DTSTAMP:20261220T095144Z
+DTSTAMP:20261220T163851Z
 UID:ee9f7bcd-6fbf-50e4-9f88-b4e208bc3c71@cp-calendar
 DESCRIPTION:Instructor: John P\nStudio: South Boulder\nSpots: 40 available
-  of 40\n\nSynced: Dec 20\, 9:51 AM UTC (2026-12-20T09:51:44Z UTC)\nTap the
+  of 40\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
+  event link\, then pick this studio and date\, to check the live schedule 
+ on corepoweryoga.com (CorePower has no direct per-class link).
+LOCATION:South Boulder
+URL:https://www.corepoweryoga.com/yoga-schedules/studio
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CorePower Yoga 2 — South Boulder
+DTSTART:20270103T160000Z
+DTEND:20270103T170000Z
+DTSTAMP:20261220T163851Z
+UID:0ab0fe30-b47f-5c0e-9cd2-76801e9fc305@cp-calendar
+DESCRIPTION:Instructor: Alex M\nStudio: South Boulder\nSpots: 35 available
+  of 35\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
+  event link\, then pick this studio and date\, to check the live schedule 
+ on corepoweryoga.com (CorePower has no direct per-class link).
+LOCATION:South Boulder
+URL:https://www.corepoweryoga.com/yoga-schedules/studio
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yoga Sculpt — South Boulder
+DTSTART:20270103T163000Z
+DTEND:20270103T173000Z
+DTSTAMP:20261220T163851Z
+UID:cb38e73c-aa8c-5ac8-98c1-20da343fbe06@cp-calendar
+DESCRIPTION:Instructor: Greg M\nStudio: South Boulder\nSpots: 54 available
+  of 54\n\nSynced: Dec 20\, 4:38 PM UTC (2026-12-20T16:38:51Z UTC)\nTap the
   event link\, then pick this studio and date\, to check the live schedule 
  on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:South Boulder
