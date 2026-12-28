@@ -8,37 +8,37 @@ X-WR-CALDESC:Auto-synced class schedule for CorePower Yoga Boulder on the
 X-WR-CALNAME:CorePower Yoga — Boulder on the Hill
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-SUMMARY:📅 Boulder on the Hill feed last generated Dec 27\, 11:25 PM UTC
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261227T232518Z
-UID:sync-banner-boulder-on-the-hill-2026-12-27@cp-calendar
+SUMMARY:📅 Boulder on the Hill feed last generated Dec 28\, 4:15 AM UTC
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20261228T041531Z
+UID:sync-banner-boulder-on-the-hill-2026-12-28@cp-calendar
 DESCRIPTION:This feed is regenerated on a schedule and Google Calendar may
   take hours to re-fetch it. Open a class's link to confirm it against the 
  live CorePower site.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Yoga Sculpt — Boulder on the Hill
-DTSTART:20261227T233000Z
-DTEND:20261228T003000Z
-DTSTAMP:20261227T232518Z
-UID:fce732bf-2e42-52bd-b00e-1efd2fcaa648@cp-calendar
-DESCRIPTION:Instructor: Allison W\nStudio: Boulder on the Hill\nSpots: 30 
- available of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC
- )\nTap the event link\, then pick this studio and date\, to check the live
-  schedule on corepoweryoga.com (CorePower has no direct per-class link).
+SUMMARY:CorePower Yoga 2 — Boulder on the Hill
+DTSTART:20261228T140000Z
+DTEND:20261228T150000Z
+DTSTAMP:20261228T041531Z
+UID:165f7ac4-aa09-53ba-82ab-44f3e3bf9658@cp-calendar
+DESCRIPTION:Instructor: Devan A\nStudio: Boulder on the Hill\nSpots: 29 av
+ ailable of 30\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\n
+ Tap the event link\, then pick this studio and date\, to check the live sc
+ hedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CorePower Yoga 2 — Boulder on the Hill
-DTSTART:20261228T140000Z
-DTEND:20261228T150000Z
-DTSTAMP:20261227T232518Z
-UID:165f7ac4-aa09-53ba-82ab-44f3e3bf9658@cp-calendar
-DESCRIPTION:Instructor: Devan A\nStudio: Boulder on the Hill\nSpots: 29 av
- ailable of 30\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
+SUMMARY:Yoga Sculpt — Boulder on the Hill
+DTSTART:20261228T190000Z
+DTEND:20261228T194500Z
+DTSTAMP:20261228T041531Z
+UID:395a6a2b-e8ec-5838-94af-0c1842ca531c@cp-calendar
+DESCRIPTION:Instructor: Sienna P\nStudio: Boulder on the Hill\nSpots: 32 a
+ vailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
  \nTap the event link\, then pick this studio and date\, to check the live 
  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
@@ -48,12 +48,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20261229T000000Z
 DTEND:20261229T010000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:4380d189-0db3-5db4-9168-d7ca33e0cff3@cp-calendar
 DESCRIPTION:Instructor: Matilde L\nStudio: Boulder on the Hill\nSpots: 32 
- available of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC
- )\nTap the event link\, then pick this studio and date\, to check the live
-  schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ available of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
+ \nTap the event link\, then pick this studio and date\, to check the live 
+ schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -61,49 +61,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20261229T013000Z
 DTEND:20261229T023000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:00f4d8c4-b95a-56c6-95ea-038ce23f4252@cp-calendar
 DESCRIPTION:Instructor: Clare F\nStudio: Boulder on the Hill\nSpots: 32 av
- ailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
- \nTap the event link\, then pick this studio and date\, to check the live 
- schedule on corepoweryoga.com (CorePower has no direct per-class link).
-LOCATION:Boulder on the Hill
-URL:https://www.corepoweryoga.com/yoga-schedules/studio
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yoga Sculpt — Boulder on the Hill
-DTSTART:20261229T140000Z
-DTEND:20261229T150000Z
-DTSTAMP:20261227T232518Z
-UID:6ab36943-ee94-5b20-8184-6dd03f4446c0@cp-calendar
-DESCRIPTION:Instructor: Margaret O\nStudio: Boulder on the Hill\nSpots: 27
-  available of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UT
- C)\nTap the event link\, then pick this studio and date\, to check the liv
- e schedule on corepoweryoga.com (CorePower has no direct per-class link).
-LOCATION:Boulder on the Hill
-URL:https://www.corepoweryoga.com/yoga-schedules/studio
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yoga Sculpt — Boulder on the Hill
-DTSTART:20261229T153000Z
-DTEND:20261229T163000Z
-DTSTAMP:20261227T232518Z
-UID:7c233d0d-394c-5021-8a1c-27f39eb5254d@cp-calendar
-DESCRIPTION:Instructor: Dylan L\nStudio: Boulder on the Hill\nSpots: 31 av
- ailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
- \nTap the event link\, then pick this studio and date\, to check the live 
- schedule on corepoweryoga.com (CorePower has no direct per-class link).
-LOCATION:Boulder on the Hill
-URL:https://www.corepoweryoga.com/yoga-schedules/studio
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yoga Sculpt — Boulder on the Hill
-DTSTART:20261229T183000Z
-DTEND:20261229T193000Z
-DTSTAMP:20261227T232518Z
-UID:bedb731c-2f6f-5de3-b07c-133c1e0e9c8c@cp-calendar
-DESCRIPTION:Instructor: Will F\nStudio: Boulder on the Hill\nSpots: 32 ava
- ilable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)\n
+ ailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\n
  Tap the event link\, then pick this studio and date\, to check the live sc
  hedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
@@ -111,12 +72,51 @@ URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
+DTSTART:20261229T140000Z
+DTEND:20261229T150000Z
+DTSTAMP:20261228T041531Z
+UID:6ab36943-ee94-5b20-8184-6dd03f4446c0@cp-calendar
+DESCRIPTION:Instructor: Margaret O\nStudio: Boulder on the Hill\nSpots: 28
+  available of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC
+ )\nTap the event link\, then pick this studio and date\, to check the live
+  schedule on corepoweryoga.com (CorePower has no direct per-class link).
+LOCATION:Boulder on the Hill
+URL:https://www.corepoweryoga.com/yoga-schedules/studio
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yoga Sculpt — Boulder on the Hill
+DTSTART:20261229T153000Z
+DTEND:20261229T163000Z
+DTSTAMP:20261228T041531Z
+UID:7c233d0d-394c-5021-8a1c-27f39eb5254d@cp-calendar
+DESCRIPTION:Instructor: Dylan L\nStudio: Boulder on the Hill\nSpots: 30 av
+ ailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\n
+ Tap the event link\, then pick this studio and date\, to check the live sc
+ hedule on corepoweryoga.com (CorePower has no direct per-class link).
+LOCATION:Boulder on the Hill
+URL:https://www.corepoweryoga.com/yoga-schedules/studio
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yoga Sculpt — Boulder on the Hill
+DTSTART:20261229T183000Z
+DTEND:20261229T193000Z
+DTSTAMP:20261228T041531Z
+UID:bedb731c-2f6f-5de3-b07c-133c1e0e9c8c@cp-calendar
+DESCRIPTION:Instructor: Will F\nStudio: Boulder on the Hill\nSpots: 32 ava
+ ilable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\nT
+ ap the event link\, then pick this studio and date\, to check the live sch
+ edule on corepoweryoga.com (CorePower has no direct per-class link).
+LOCATION:Boulder on the Hill
+URL:https://www.corepoweryoga.com/yoga-schedules/studio
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20261229T210000Z
 DTEND:20261229T220000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:3b383955-860e-5745-b934-2d1a82493113@cp-calendar
 DESCRIPTION:Instructor: Eileen T\nStudio: Boulder on the Hill\nSpots: 30 a
- vailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
+ vailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
  \nTap the event link\, then pick this studio and date\, to check the live 
  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
@@ -126,10 +126,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20261229T223000Z
 DTEND:20261229T233000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:85cdd387-1e3d-5925-a2fc-9d5424d364c5@cp-calendar
 DESCRIPTION:Instructor: Eileen T\nStudio: Boulder on the Hill\nSpots: 31 a
- vailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
+ vailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
  \nTap the event link\, then pick this studio and date\, to check the live 
  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
@@ -139,12 +139,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — Boulder on the Hill
 DTSTART:20261230T014500Z
 DTEND:20261230T024500Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:984bd7d6-bdbf-5197-a10d-cd71be11d062@cp-calendar
 DESCRIPTION:Instructor: Allison W\nStudio: Boulder on the Hill\nSpots: 30 
- available of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC
- )\nTap the event link\, then pick this studio and date\, to check the live
-  schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ available of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
+ \nTap the event link\, then pick this studio and date\, to check the live 
+ schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -152,12 +152,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20261230T153000Z
 DTEND:20261230T163000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:2cca16d4-3306-5dde-99e5-7db153c653ee@cp-calendar
 DESCRIPTION:Instructor: Kaley M\nStudio: Boulder on the Hill\nSpots: 32 av
- ailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
- \nTap the event link\, then pick this studio and date\, to check the live 
- schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\n
+ Tap the event link\, then pick this studio and date\, to check the live sc
+ hedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -165,12 +165,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — Boulder on the Hill
 DTSTART:20261230T170000Z
 DTEND:20261230T180000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:fd652f58-270f-536b-bf31-0b693c213d7c@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: Boulder on the Hill\nSpots: 32 av
- ailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
- \nTap the event link\, then pick this studio and date\, to check the live 
- schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\n
+ Tap the event link\, then pick this studio and date\, to check the live sc
+ hedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -178,12 +178,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20261230T223000Z
 DTEND:20261230T233000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:953e33f9-54ed-5a70-8474-ed211178dc90@cp-calendar
 DESCRIPTION:Instructor: Will F\nStudio: Boulder on the Hill\nSpots: 32 ava
- ilable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)\n
- Tap the event link\, then pick this studio and date\, to check the live sc
- hedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ilable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\nT
+ ap the event link\, then pick this studio and date\, to check the live sch
+ edule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -191,10 +191,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga Strength X — Boulder on the Hill
 DTSTART:20261231T001500Z
 DTEND:20261231T010000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:c0e4d664-aa52-541c-a9af-8a6e6689c68f@cp-calendar
 DESCRIPTION:Instructor: Monica M\nStudio: Boulder on the Hill\nSpots: 21 a
- vailable of 25\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
+ vailable of 25\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
  \nTap the event link\, then pick this studio and date\, to check the live 
  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
@@ -204,12 +204,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20261231T013000Z
 DTEND:20261231T023000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:e67dfc03-f7ba-5640-988c-9e56656683eb@cp-calendar
-DESCRIPTION:Instructor: Jennifer B\nStudio: Boulder on the Hill\nSpots: 31
-  available of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UT
- C)\nTap the event link\, then pick this studio and date\, to check the liv
- e schedule on corepoweryoga.com (CorePower has no direct per-class link).
+DESCRIPTION:Instructor: Jennifer B\nStudio: Boulder on the Hill\nSpots: 30
+  available of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC
+ )\nTap the event link\, then pick this studio and date\, to check the live
+  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -217,12 +217,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20261231T153000Z
 DTEND:20261231T163000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:a4b1b8e7-e5ee-5fc5-aa8f-451bd0275fbb@cp-calendar
 DESCRIPTION:Instructor: Will F\nStudio: Boulder on the Hill\nSpots: 39 ava
- ilable of 40\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)\n
- Tap the event link\, then pick this studio and date\, to check the live sc
- hedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ilable of 40\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\nT
+ ap the event link\, then pick this studio and date\, to check the live sch
+ edule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -230,12 +230,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20261231T210000Z
 DTEND:20261231T220000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:ae4f5557-e27c-57b6-ab48-d27f513e9cb1@cp-calendar
-DESCRIPTION:Instructor: Dylan L\nStudio: Boulder on the Hill\nSpots: 30 av
- ailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
- \nTap the event link\, then pick this studio and date\, to check the live 
- schedule on corepoweryoga.com (CorePower has no direct per-class link).
+DESCRIPTION:Instructor: Dylan L\nStudio: Boulder on the Hill\nSpots: 29 av
+ ailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\n
+ Tap the event link\, then pick this studio and date\, to check the live sc
+ hedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -243,12 +243,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270101T170000Z
 DTEND:20270101T180000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:e8be8092-0eeb-5cdc-b543-884f191a768b@cp-calendar
 DESCRIPTION:Instructor: Allison W\nStudio: Boulder on the Hill\nSpots: 31 
- available of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC
- )\nTap the event link\, then pick this studio and date\, to check the live
-  schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ available of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
+ \nTap the event link\, then pick this studio and date\, to check the live 
+ schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -256,12 +256,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270101T183000Z
 DTEND:20270101T193000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:4a85bf52-32a6-5512-85d1-324113042a73@cp-calendar
 DESCRIPTION:Instructor: Allison W\nStudio: Boulder on the Hill\nSpots: 30 
- available of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC
- )\nTap the event link\, then pick this studio and date\, to check the live
-  schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ available of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
+ \nTap the event link\, then pick this studio and date\, to check the live 
+ schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -269,12 +269,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270102T153000Z
 DTEND:20270102T163000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:5206fafc-3bbe-5ddd-8fcc-908f4115e868@cp-calendar
 DESCRIPTION:Instructor: Emerson M\nStudio: Boulder on the Hill\nSpots: 32 
- available of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC
- )\nTap the event link\, then pick this studio and date\, to check the live
-  schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ available of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
+ \nTap the event link\, then pick this studio and date\, to check the live 
+ schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -282,12 +282,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270102T164500Z
 DTEND:20270102T174500Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:f42a20fd-b36b-56b2-b03d-908d1b8fc9aa@cp-calendar
 DESCRIPTION:Instructor: Jess W\nStudio: Boulder on the Hill\nSpots: 40 ava
- ilable of 40\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)\n
- Tap the event link\, then pick this studio and date\, to check the live sc
- hedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ilable of 40\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\nT
+ ap the event link\, then pick this studio and date\, to check the live sch
+ edule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -295,12 +295,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 1 — Boulder on the Hill
 DTSTART:20270102T203000Z
 DTEND:20270102T213000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:f450d0c2-a7e5-59f3-b44f-e5a049f65db9@cp-calendar
 DESCRIPTION:Instructor: Jennifer B\nStudio: Boulder on the Hill\nSpots: 32
-  available of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UT
- C)\nTap the event link\, then pick this studio and date\, to check the liv
- e schedule on corepoweryoga.com (CorePower has no direct per-class link).
+  available of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC
+ )\nTap the event link\, then pick this studio and date\, to check the live
+  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -308,12 +308,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — Boulder on the Hill
 DTSTART:20270103T170000Z
 DTEND:20270103T180000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:086a22fe-fd3e-5447-b6f3-a5a44d837139@cp-calendar
-DESCRIPTION:Instructor: Jennifer B\nStudio: Boulder on the Hill\nSpots: 25
-  available of 25\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UT
- C)\nTap the event link\, then pick this studio and date\, to check the liv
- e schedule on corepoweryoga.com (CorePower has no direct per-class link).
+DESCRIPTION:Instructor: Jennifer B\nStudio: Boulder on the Hill\nSpots: 23
+  available of 25\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC
+ )\nTap the event link\, then pick this studio and date\, to check the live
+  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -321,12 +321,12 @@ BEGIN:VEVENT
 SUMMARY:Free Community Flow Class — Boulder on the Hill
 DTSTART:20270103T183000Z
 DTEND:20270103T193000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:11a98da8-c792-5dc2-a5d7-7d403bd6d298@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: Boulder on the Hill\nSpots: 32 av
- ailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
- \nTap the event link\, then pick this studio and date\, to check the live 
- schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\n
+ Tap the event link\, then pick this studio and date\, to check the live sc
+ hedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -334,12 +334,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — Boulder on the Hill
 DTSTART:20270104T140000Z
 DTEND:20270104T150000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:d3c2961f-7480-596c-9268-9bddf33cafcb@cp-calendar
 DESCRIPTION:Instructor: Devan A\nStudio: Boulder on the Hill\nSpots: 30 av
- ailable of 30\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
- \nTap the event link\, then pick this studio and date\, to check the live 
- schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ailable of 30\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\n
+ Tap the event link\, then pick this studio and date\, to check the live sc
+ hedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -347,12 +347,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — Boulder on the Hill
 DTSTART:20270104T153000Z
 DTEND:20270104T163000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:3543e736-e9c8-5ad7-aaf8-942d4cbc6152@cp-calendar
 DESCRIPTION:Instructor: Jennifer B\nStudio: Boulder on the Hill\nSpots: 30
-  available of 30\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UT
- C)\nTap the event link\, then pick this studio and date\, to check the liv
- e schedule on corepoweryoga.com (CorePower has no direct per-class link).
+  available of 30\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC
+ )\nTap the event link\, then pick this studio and date\, to check the live
+  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -360,10 +360,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270104T183000Z
 DTEND:20270104T193000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:155f193d-ca5f-54de-91d2-6755180fe2b5@cp-calendar
 DESCRIPTION:Instructor: Ashlyn C\nStudio: Boulder on the Hill\nSpots: 32 a
- vailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
+ vailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
  \nTap the event link\, then pick this studio and date\, to check the live 
  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
@@ -373,12 +373,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270104T210000Z
 DTEND:20270104T220000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:44c96fed-d3aa-5b32-9e2d-fdaa7c5f520c@cp-calendar
 DESCRIPTION:Instructor: Jess W\nStudio: Boulder on the Hill\nSpots: 32 ava
- ilable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)\n
- Tap the event link\, then pick this studio and date\, to check the live sc
- hedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ilable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\nT
+ ap the event link\, then pick this studio and date\, to check the live sch
+ edule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -386,10 +386,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270105T140000Z
 DTEND:20270105T150000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:aa4b0ab0-2363-5230-807d-0634a1cc581c@cp-calendar
 DESCRIPTION:Instructor: Sophie E\nStudio: Boulder on the Hill\nSpots: 32 a
- vailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
+ vailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
  \nTap the event link\, then pick this studio and date\, to check the live 
  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
@@ -399,12 +399,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — Boulder on the Hill
 DTSTART:20270106T000000Z
 DTEND:20270106T010000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:2ab4ff42-b6ab-5fe0-81e4-69e3dc52a3a8@cp-calendar
 DESCRIPTION:Instructor: Jennifer B\nStudio: Boulder on the Hill\nSpots: 30
-  available of 30\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UT
- C)\nTap the event link\, then pick this studio and date\, to check the liv
- e schedule on corepoweryoga.com (CorePower has no direct per-class link).
+  available of 30\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC
+ )\nTap the event link\, then pick this studio and date\, to check the live
+  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -412,12 +412,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — Boulder on the Hill
 DTSTART:20270106T014500Z
 DTEND:20270106T024500Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:b39468bf-ebc6-556f-a389-838efc07eb8f@cp-calendar
 DESCRIPTION:Instructor: Jess W\nStudio: Boulder on the Hill\nSpots: 32 ava
- ilable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)\n
- Tap the event link\, then pick this studio and date\, to check the live sc
- hedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ilable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\nT
+ ap the event link\, then pick this studio and date\, to check the live sch
+ edule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -425,12 +425,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270106T153000Z
 DTEND:20270106T163000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:553a2d6b-d3bb-55ac-baa7-d9fbde2392cd@cp-calendar
 DESCRIPTION:Instructor: Kaley M\nStudio: Boulder on the Hill\nSpots: 32 av
- ailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
- \nTap the event link\, then pick this studio and date\, to check the live 
- schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\n
+ Tap the event link\, then pick this studio and date\, to check the live sc
+ hedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -438,12 +438,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — Boulder on the Hill
 DTSTART:20270106T170000Z
 DTEND:20270106T180000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:6e16a0f6-1011-5a5d-a088-ec8fdc89ad13@cp-calendar
 DESCRIPTION:Instructor: Tunde B\nStudio: Boulder on the Hill\nSpots: 32 av
- ailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
- \nTap the event link\, then pick this studio and date\, to check the live 
- schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\n
+ Tap the event link\, then pick this studio and date\, to check the live sc
+ hedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -451,12 +451,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270106T223000Z
 DTEND:20270106T233000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:baf33944-fc27-5cb5-97c3-f6822101aa9b@cp-calendar
 DESCRIPTION:Instructor: Jess W\nStudio: Boulder on the Hill\nSpots: 32 ava
- ilable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)\n
- Tap the event link\, then pick this studio and date\, to check the live sc
- hedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ilable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\nT
+ ap the event link\, then pick this studio and date\, to check the live sch
+ edule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -464,10 +464,10 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga Strength X — Boulder on the Hill
 DTSTART:20270107T001500Z
 DTEND:20270107T010000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:19797c49-7e27-5dcd-ac45-175700e85aae@cp-calendar
 DESCRIPTION:Instructor: Monica M\nStudio: Boulder on the Hill\nSpots: 25 a
- vailable of 25\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
+ vailable of 25\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
  \nTap the event link\, then pick this studio and date\, to check the live 
  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
@@ -477,10 +477,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270107T013000Z
 DTEND:20270107T023000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:dca6158a-612b-5f1e-bb5c-81f444090eb7@cp-calendar
 DESCRIPTION:Instructor: Sophia W\nStudio: Boulder on the Hill\nSpots: 31 a
- vailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
+ vailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
  \nTap the event link\, then pick this studio and date\, to check the live 
  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
@@ -490,12 +490,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270107T140000Z
 DTEND:20270107T150000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:38641d01-19e5-5f6b-b16d-316997adca70@cp-calendar
 DESCRIPTION:Instructor: Margaret O\nStudio: Boulder on the Hill\nSpots: 40
-  available of 40\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UT
- C)\nTap the event link\, then pick this studio and date\, to check the liv
- e schedule on corepoweryoga.com (CorePower has no direct per-class link).
+  available of 40\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC
+ )\nTap the event link\, then pick this studio and date\, to check the live
+  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -503,10 +503,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270107T153000Z
 DTEND:20270107T163000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:8b667d43-f287-503f-9cd2-858ea6ef7023@cp-calendar
-DESCRIPTION:Instructor: Phoebe W\nStudio: Boulder on the Hill\nSpots: 30 a
- vailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
+DESCRIPTION:Instructor: Phoebe W\nStudio: Boulder on the Hill\nSpots: 29 a
+ vailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
  \nTap the event link\, then pick this studio and date\, to check the live 
  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
@@ -516,12 +516,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270107T210000Z
 DTEND:20270107T220000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:51cab7fa-e113-591d-b0cf-da4cc2f00bd2@cp-calendar
 DESCRIPTION:Instructor: Dylan L\nStudio: Boulder on the Hill\nSpots: 32 av
- ailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
- \nTap the event link\, then pick this studio and date\, to check the live 
- schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\n
+ Tap the event link\, then pick this studio and date\, to check the live sc
+ hedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -529,12 +529,12 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270107T223000Z
 DTEND:20270107T233000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:3593f0a5-2a6f-5f9f-9f13-38a45a046b93@cp-calendar
 DESCRIPTION:Instructor: Margaret O\nStudio: Boulder on the Hill\nSpots: 32
-  available of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UT
- C)\nTap the event link\, then pick this studio and date\, to check the liv
- e schedule on corepoweryoga.com (CorePower has no direct per-class link).
+  available of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC
+ )\nTap the event link\, then pick this studio and date\, to check the live
+  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -542,10 +542,10 @@ BEGIN:VEVENT
 SUMMARY:Yoga Sculpt — Boulder on the Hill
 DTSTART:20270108T183000Z
 DTEND:20270108T193000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:79bd87f3-02e4-5444-bfcb-b1e46b7075e7@cp-calendar
 DESCRIPTION:Instructor: Olivia W\nStudio: Boulder on the Hill\nSpots: 40 a
- vailable of 40\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
+ vailable of 40\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)
  \nTap the event link\, then pick this studio and date\, to check the live 
  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
@@ -555,12 +555,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 1 — Boulder on the Hill
 DTSTART:20270109T203000Z
 DTEND:20270109T213000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:7e6e374b-96e3-5be5-bbbf-8a3bb4b73cb9@cp-calendar
 DESCRIPTION:Instructor: Riley C\nStudio: Boulder on the Hill\nSpots: 32 av
- ailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
- \nTap the event link\, then pick this studio and date\, to check the live 
- schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\n
+ Tap the event link\, then pick this studio and date\, to check the live sc
+ hedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -568,12 +568,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 2 — Boulder on the Hill
 DTSTART:20270110T170000Z
 DTEND:20270110T180000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:16eb60b9-dfee-59ea-8bff-41cdcb902bdd@cp-calendar
 DESCRIPTION:Instructor: Jennifer B\nStudio: Boulder on the Hill\nSpots: 25
-  available of 25\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UT
- C)\nTap the event link\, then pick this studio and date\, to check the liv
- e schedule on corepoweryoga.com (CorePower has no direct per-class link).
+  available of 25\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC
+ )\nTap the event link\, then pick this studio and date\, to check the live
+  schedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
@@ -581,12 +581,12 @@ BEGIN:VEVENT
 SUMMARY:CorePower Yoga 1 — Boulder on the Hill
 DTSTART:20270110T183000Z
 DTEND:20270110T193000Z
-DTSTAMP:20261227T232518Z
+DTSTAMP:20261228T041531Z
 UID:fec561aa-a7cf-5c53-86bf-afb1aaa4086b@cp-calendar
 DESCRIPTION:Instructor: Riley C\nStudio: Boulder on the Hill\nSpots: 32 av
- ailable of 32\n\nSynced: Dec 27\, 11:25 PM UTC (2026-12-27T23:25:18Z UTC)
- \nTap the event link\, then pick this studio and date\, to check the live 
- schedule on corepoweryoga.com (CorePower has no direct per-class link).
+ ailable of 32\n\nSynced: Dec 28\, 4:15 AM UTC (2026-12-28T04:15:31Z UTC)\n
+ Tap the event link\, then pick this studio and date\, to check the live sc
+ hedule on corepoweryoga.com (CorePower has no direct per-class link).
 LOCATION:Boulder on the Hill
 URL:https://www.corepoweryoga.com/yoga-schedules/studio
 END:VEVENT
